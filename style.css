@@ -1,0 +1,172 @@
+/* Import a Serif font for headings to match the image */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+:root {
+  --primary-dark: #0a192f; /* Deep Navy from image */
+  --accent-gold: #f39c12;  /* Gold/Yellow from image */
+  --white: #ffffff;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#f8f9fa;
+  color:#333;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background: var(--primary-dark);
+  color:#fff;
+  align-items:center;
+  border-bottom: 2px solid var(--accent-gold);
+}
+
+.navbar nav a{
+  margin:0 15px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+}
+.logo span{ color: var(--accent-gold); margin-left: 10px; font-size: 0.8em; }
+
+/* Brochure Button */
+.brochure-btn{
+  background: var(--accent-gold);
+  color: var(--primary-dark);
+  padding:10px 16px;
+  border-radius:4px;
+  text-decoration:none;
+  font-weight:700;
+  transition:0.3s;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)),
+    url('images/AAC-Blocks.webp');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+
+.hero h1{
+  font-family: 'Playfair Display', serif; /* Matching the image font */
+  font-size: 72px;
+  line-height: 1.1;
+}
+
+.hero h1 span { color: var(--accent-gold); }
+
+.btn-primary{
+  display:inline-block;
+  margin-top:25px;
+  background: var(--accent-gold);
+  padding:15px 30px;
+  color: var(--primary-dark);
+  border-radius:4px;
+  text-decoration:none;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition:0.3s;
+}
+
+/* ABOUT */
+.about h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+/* PRODUCTS - LARGER IMAGES */
+.products{
+  padding:80px 20px;
+  background:#fff;
+  text-align:center;
+}
+
+.product-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* Increased min-width for larger cards */
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.product-card{
+  background:#fff;
+  padding:15px;
+  border-radius:0; /* Boxy look like the image */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  text-align:left;
+}
+
+.product-card img{
+  width:100%;
+  height:350px; /* Significantly increased height */
+  object-fit:cover;
+  margin-bottom:20px;
+}
+
+.product-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: var(--primary-dark);
+}
+
+/* STRENGTH & CTA */
+.strength, .cta {
+  background: var(--primary-dark);
+  color: #fff;
+  padding: 100px 20px;
+}
+
+/* TESTIMONIALS */
+.testimonial h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--accent-gold);
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25d366;
+  color:#fff;
+  padding:15px 25px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight: 600;
+  box-shadow:0 4px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero h1{ font-size:48px; }
+  .product-grid { grid-template-columns: 1fr; }
+}
